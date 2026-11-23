@@ -86,6 +86,7 @@
 - [Free Podcast Transcription](https://freepodcasttranscription.com) - Runs locally in your browser.
 - [Gladia](https://www.gladia.io) - Transcription with real-time processing.
 - [Whisper-Web](https://github.com/PierreMesure/whisper-web) - Local transcription using WebGPU, with optimised fine-tuned models for several languages. (FOSS)
+- [Audio to Text](https://bestlatestapps.com/ai/audio-to-text/) - Runs Whisper locally in your browser and exports a transcript or SRT file.
 
 ### Self-hosted
 
