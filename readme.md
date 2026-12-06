@@ -86,6 +86,7 @@
 - [Free Podcast Transcription](https://freepodcasttranscription.com) - Runs locally in your browser.
 - [Gladia](https://www.gladia.io) - Transcription with real-time processing.
 - [Whisper-Web](https://github.com/PierreMesure/whisper-web) - Local transcription using WebGPU, with optimised fine-tuned models for several languages. (FOSS)
+- [Video to SRT](https://bestlatestapps.com/ai/video-to-srt/) - Makes SRT or VTT captions from a video in the browser with Whisper. No upload.
 
 ### Self-hosted
 
